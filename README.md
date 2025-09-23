@@ -39,8 +39,7 @@ On its own, Microwatt would need to run thousands of operations to filter even a
 
 ## Proven Metrics to be Delivered
 
-** Functional Correctness:**
-
+1. **Functional Correctness:**
 
    - We will design the FIR accelerator to generate the correct impulse response, so that the outputs directly match the four programmed coefficients. This is the most basic but important check of filter correctness.
 
