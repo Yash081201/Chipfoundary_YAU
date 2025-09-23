@@ -82,11 +82,21 @@ Verification Coverage
 
 2. **FUTURE SCOPE:**
 
-   - 1) Scaling the FIR design – Extend from 4 taps to 8 or 16 taps for sharper filtering and improved performance in real-world DSP tasks such as audio or sensor data processing.
+   - Scaling the FIR design – Extend from 4 taps to 8 or 16 taps for sharper filtering and improved performance in real-world DSP tasks such as audio or sensor data processing.
 
-   - 2) Adding an RMS Core – Integrate a Root Mean Square (RMS) accelerator to measure signal energy, complementing the FIR filter and enabling more advanced DSP applications like vibration analysis or health monitoring.
+   - Adding an RMS Core – Integrate a Root Mean Square (RMS) accelerator to measure signal energy, complementing the FIR filter and enabling more advanced DSP applications like vibration analysis or health monitoring.
 
-###
+
+
+
+
+
+
+##################################################################################################################################
+
+
+
+
 
 
 # OpenFrame Overview
