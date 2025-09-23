@@ -37,7 +37,7 @@ On its own, Microwatt would need to run thousands of operations to filter even a
 <img src="https://raw.githubusercontent.com/Yash081201/Chipfoundry_YAU/main/20.07.21_80199935.jpg" width="256">
 
 
-## Proven Metrics to be Delivered
+# Proven Metrics to be Delivered
 
 1. **Functional Correctness:**
 
