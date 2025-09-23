@@ -34,7 +34,7 @@ The FIR accelerator takes over repetitive math-heavy work that would otherwise s
 On its own, Microwatt would need to run thousands of operations to filter even a small batch of data. For example, filtering 256 samples with a 4-tap FIR requires nearly 1,800 multiplications and additions in software. With the FIR accelerator, that same job is handled in hardware, giving about a 4–5× speedup while leaving the CPU free to handle higher-level logic.
 
 
-<img src="https://raw.githubusercontent.com/Yash081201/Chipfoundry_YAU/main/20.07.21_80199935.jpg" width="180">
+<img src="https://raw.githubusercontent.com/Yash081201/Chipfoundry_YAU/main/20.07.21_80199935.jpg" width="256">
 
 
 # Proven Metrics to be Delivered
