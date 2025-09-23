@@ -36,7 +36,7 @@ On its own, Microwatt would need to run thousands of operations to filter even a
 
 <img src="https://raw.githubusercontent.com/Yash081201/Chipfoundry_YAU/main/20.07.21_80199935.jpg" width="256">
 
-1. **Proven Metrics to be Delivered
+1. **Proven Metrics to be Delivered**
 
 Functional Correctness:
 
@@ -80,7 +80,7 @@ Verification Coverage
 
    - Our aim is not exhaustive coverage like in an industry project, but a clear demonstration that the design works for representative test cases and passes functional checks.
 
-2. **FUTURE SCOPE:
+2. **FUTURE SCOPE:**
 
 1) Scaling the FIR design – Extend from 4 taps to 8 or 16 taps for sharper filtering and improved performance in real-world DSP tasks such as audio or sensor data processing.
 
