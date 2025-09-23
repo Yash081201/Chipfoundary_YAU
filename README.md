@@ -94,7 +94,8 @@ Verification Coverage
 
  
  <h2 align="center">Team_YAU</h1>
-1. Kodanda Rama Yaswanth Kumar Ramadugu
+
+1. Kodanda Rama Yaswanth Kumar Ramadugu (kodandaramayaswanthkumar1@gmail.com)
 
 2. Uday Teja Bandaru
    
