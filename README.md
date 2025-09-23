@@ -1,4 +1,4 @@
-# EXTENDING A MICROWATT WITH A 4-TAP DSP ACCELERATOR
+# Extending a Microwatt with a 4-TAP Acceleration
 
 ## Introduction:
 
