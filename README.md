@@ -1,6 +1,6 @@
 # EXTENDING A MICROWATT WITH A 4-TAP DSP ACCELERATOR
 
-##Introduction:
+## Introduction:
 
 Microwatt is an open-source 64-bit POWER ISA core designed as a reference implementation of the POWER architecture.
 Digital signal processing (DSP) is fundamental in IoT, robotics, and edge devices, where tasks such as noise filtering and feature extraction are often performed inefficiently in software. To address this, our project integrates a 4-tap FIR (Finite Impulse Response) filter accelerator into the Microwatt SoC. The FIR block functions as a hardware co-processor, offloading DSP tasks from the CPU to specialized hardware.
