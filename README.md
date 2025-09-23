@@ -86,18 +86,12 @@ Verification Coverage
 
    - Adding an RMS Core – Integrate a Root Mean Square (RMS) accelerator to measure signal energy, complementing the FIR filter and enabling more advanced DSP applications like vibration analysis or health monitoring.
 
-##
-##
-##
-##
+
+<h2 align="center">THE END</h2>
+
 ##
 END OF PROPOSAL
 ##
-##
-##
-##
-##
-
 
 
 # OpenFrame Overview
