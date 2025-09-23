@@ -39,7 +39,7 @@ On its own, Microwatt would need to run thousands of operations to filter even a
 
 # Proven Metrics to be Delivered
 
-1. **Functional Correctness:**
+## 1. **Functional Correctness:**
 
    - We will design the FIR accelerator to generate the correct impulse response, so that the outputs directly match the four programmed coefficients. This is the most basic but important check of filter correctness.
 
@@ -80,7 +80,7 @@ Verification Coverage
 
    - Our aim is not exhaustive coverage like in an industry project, but a clear demonstration that the design works for representative test cases and passes functional checks.
 
-2. **FUTURE SCOPE:**
+## 2. **FUTURE SCOPE:**
 
    - Scaling the FIR design – Extend from 4 taps to 8 or 16 taps for sharper filtering and improved performance in real-world DSP tasks such as audio or sensor data processing.
 
