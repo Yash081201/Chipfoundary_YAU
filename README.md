@@ -36,39 +36,51 @@ On its own, Microwatt would need to run thousands of operations to filter even a
 
 <img src="https://raw.githubusercontent.com/Yash081201/Chipfoundry_YAU/main/20.07.21_80199935.jpg" width="256">
 
-## Proven Metrics to be Delivered
+1. **Proven Metrics to be Delivered
 
-## Functional Correctness:
+Functional Correctness:
 
-•	We will design the FIR accelerator to generate the correct impulse response, so that the outputs directly match the four programmed coefficients. This is the most basic but important check of filter correctness.
 
-•	With constant input values, we will ensure the output stabilizes at the input value multiplied by the sum of coefficients. This confirms that the DC gain is correct and that the filter is stable under steady inputs.
+   - We will design the FIR accelerator to generate the correct impulse response, so that the outputs directly match the four programmed coefficients. This is the most basic but important check of filter correctness.
+
+
+   - With constant input values, we will ensure the output stabilizes at the input value multiplied by the sum of coefficients. This confirms that the DC gain is correct and that the filter is stable under steady inputs.
 Performance
 
-•	We will implement an iterative single-MAC design, where each tap is processed in sequence. This approach allows each sample to be processed within ~4–6 cycles, which is efficient enough for our scope while keeping the design area small.
 
-•	By comparing results against a software FIR loop running on Microwatt, we expect to demonstrate at least a 3–4× speedup for a block of 256 samples. This proves that hardware acceleration brings real benefits even for a simple DSP task.
+   - We will implement an iterative single-MAC design, where each tap is processed in sequence. This approach allows each sample to be processed within ~4–6 cycles, which is efficient enough for our scope while keeping the design area small.
+
+
+   - By comparing results against a software FIR loop running on Microwatt, we expect to demonstrate at least a 3–4× speedup for a block of 256 samples. This proves that hardware acceleration brings real benefits even for a simple DSP task.
 Resource Utilization
 
-•	Based on synthesis with SKY130 standard cells, we expect the FIR accelerator to fit within ~3.5k–5k standard cells, which is very small compared to the 15 mm² user project area of OpenFrame.
 
-•	The design will be synthesized to operate reliably at 25–40 MHz, which is a practical range for FPGA simulation and chip implementation. This shows that our design is both area-efficient and timing-friendly.
+   - Based on synthesis with SKY130 standard cells, we expect the FIR accelerator to fit within ~3.5k–5k standard cells, which is very small compared to the 15 mm² user project area of OpenFrame.
+
+
+   - The design will be synthesized to operate reliably at 25–40 MHz, which is a practical range for FPGA simulation and chip implementation. This shows that our design is both area-efficient and timing-friendly.
 Accuracy
 
-•	We will use the Q1.15 fixed-point format (1 sign bit + 15 fractional bits), which balances precision and hardware cost. This gives us 16-bit signed fractional values, commonly used in DSP.
 
-•	Outputs will be verified against Python golden models (e.g., NumPy-based FIR filtering), with an expected error margin no greater than ±1–2 LSB. This ensures correctness despite fixed-point rounding.
+   - We will use the Q1.15 fixed-point format (1 sign bit + 15 fractional bits), which balances precision and hardware cost. This gives us 16-bit signed fractional values, commonly used in DSP.
 
-•	To handle overflow, we will implement saturation logic so that values clamp at maximum/minimum rather than wrapping around. This is important for stability in practical use.
+
+   - Outputs will be verified against Python golden models (e.g., NumPy-based FIR filtering), with an expected error margin no greater than ±1–2 LSB. This ensures correctness despite fixed-point rounding.
+
+
+   - To handle overflow, we will implement saturation logic so that values clamp at maximum/minimum rather than wrapping around. This is important for stability in practical use.
 Verification Coverage
 
-•	We will create Verilog testbenches to exercise the design with impulse, DC, and sine/noisy waveforms. This covers the most important real-world cases for a small FIR filter.
 
-•	We will also validate all register paths and control signals (START, BUSY, DONE, RESET) in simulation, to show that the accelerator integrates cleanly with the Microwatt system.
+   - We will create Verilog testbenches to exercise the design with impulse, DC, and sine/noisy waveforms. This covers the most important real-world cases for a small FIR filter.
 
-•	Our aim is not exhaustive coverage like in an industry project, but a clear demonstration that the design works for representative test cases and passes functional checks.
 
-## FUTURE SCOPE:
+   - We will also validate all register paths and control signals (START, BUSY, DONE, RESET) in simulation, to show that the accelerator integrates cleanly with the Microwatt system.
+
+
+   - Our aim is not exhaustive coverage like in an industry project, but a clear demonstration that the design works for representative test cases and passes functional checks.
+
+2. **FUTURE SCOPE:
 
 1) Scaling the FIR design – Extend from 4 taps to 8 or 16 taps for sharper filtering and improved performance in real-world DSP tasks such as audio or sensor data processing.
 
