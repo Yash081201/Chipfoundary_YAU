@@ -96,9 +96,10 @@ Verification Coverage
 
 1. Kodanda Rama Yaswanth Kumar Ramadugu (kodandaramayaswanthkumar1@gmail.com)
 
-2. Uday Teja Bandaru (udayteja1502@gmail.com)
-   
-3. Aditya Bhaskaran (adityabhaskaran29@gmail.com)
+2. Aditya Bhaskaran (adityabhaskaran29@gmail.com)
+
+3. Uday Teja Bandaru (udayteja1502@gmail.com)  
+
 
  
 <p>&nbsp;</p> <!-- blank space -->
