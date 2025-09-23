@@ -5,7 +5,7 @@
 Microwatt is an open-source 64-bit POWER ISA core designed as a reference implementation of the POWER architecture.
 Digital signal processing (DSP) is fundamental in IoT, robotics, and edge devices, where tasks such as noise filtering and feature extraction are often performed inefficiently in software. To address this, our project integrates a 4-tap FIR (Finite Impulse Response) filter accelerator into the Microwatt SoC. The FIR block functions as a hardware co-processor, offloading DSP tasks from the CPU to specialized hardware.
 
-# Aim:
+## Aim:
 The aim of this project is to design, verify, and integrate a Wishbone-attached 4-tap FIR filter block with Microwatt. Specifically, the project will:
 
 •	Implement a 4-tap FIR filter with Q1.15 fixed-point arithmetic.
@@ -19,7 +19,7 @@ The aim of this project is to design, verify, and integrate a Wishbone-attached 
 •	Deliver reproducible RTL, testbenches, documentation, and OpenLane synthesis results.
 
 
-**DSP Tasks Offloaded from the CPU:**
+## DSP Tasks Offloaded from the CPU:
 
 The FIR accelerator takes over repetitive math-heavy work that would otherwise slow down Microwatt. Instead of the CPU looping through hundreds of multiplications and additions, the accelerator filters directly in hardware. This is especially useful for:
 
@@ -30,7 +30,7 @@ The FIR accelerator takes over repetitive math-heavy work that would otherwise s
 •	Feature extraction for AI/ML: Preparing signals (like audio or vibration data) by isolating certain frequency bands. This gives Microwatt or higher-level ML models easier, cleaner data to work with.
 
 
-**Why it matters:**
+## Why it matters:
 On its own, Microwatt would need to run thousands of operations to filter even a small batch of data. For example, filtering 256 samples with a 4-tap FIR requires nearly 1,800 multiplications and additions in software. With the FIR accelerator, that same job is handled in hardware, giving about a 4–5× speedup while leaving the CPU free to handle higher-level logic.
 
 
