@@ -1,4 +1,5 @@
-# Extending a Microwatt with a 4-TAP Acceleration
+ <h2 align="center"> # Extending a Microwatt with a 4-TAP Acceleration</h1>
+ # Extending a Microwatt with a 4-TAP Acceleration
 
 ## Introduction:
 
