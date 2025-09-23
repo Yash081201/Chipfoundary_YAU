@@ -87,6 +87,11 @@ Verification Coverage
    - Adding an RMS Core – Integrate a Root Mean Square (RMS) accelerator to measure signal energy, complementing the FIR filter and enabling more advanced DSP applications like vibration analysis or health monitoring.
 
 
+<p>&nbsp;</p> <!-- blank space -->
+<p>&nbsp;</p> <!-- blank space -->
+
+
+
 <h2 align="center">THE END OF PROPOSAL</h1>
 
 
@@ -106,13 +111,6 @@ Verification Coverage
 
 
 
-
-
-
-
-
-
-#
 # OpenFrame Overview
 
 The OpenFrame Project provides an empty harness chip that differs significantly from the Caravel and Caravan designs. Unlike Caravel and Caravan, which include integrated SoCs and additional features, OpenFrame offers only the essential padframe, providing users with a clean slate for their custom designs.
