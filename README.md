@@ -19,7 +19,7 @@ The aim of this project is to design, verify, and integrate a Wishbone-attached 
 •	Deliver reproducible RTL, testbenches, documentation, and OpenLane synthesis results.
 
 
-## DSP Tasks Offloaded from the CPU:
+# DSP Tasks Offloaded from the CPU:
 
 The FIR accelerator takes over repetitive math-heavy work that would otherwise slow down Microwatt. Instead of the CPU looping through hundreds of multiplications and additions, the accelerator filters directly in hardware. This is especially useful for:
 
