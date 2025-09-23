@@ -99,7 +99,7 @@ Verification Coverage
 
 2. Uday Teja Bandaru (udayteja1502@gmail.com)
    
-3. Aditya Bhaskaran
+3. Aditya Bhaskaran (adityabhaskaran29@gmail.com)
 
  
 <p>&nbsp;</p> <!-- blank space -->
