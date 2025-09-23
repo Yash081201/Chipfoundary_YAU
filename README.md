@@ -7,17 +7,28 @@ Digital signal processing (DSP) is fundamental in IoT, robotics, and edge device
 
 **Aim:**
 The aim of this project is to design, verify, and integrate a Wishbone-attached 4-tap FIR filter block with Microwatt. Specifically, the project will:
+
 •	Implement a 4-tap FIR filter with Q1.15 fixed-point arithmetic.
+
 •	Expose programmable coefficients and simple control/status registers to the CPU.
+
 •	Verify functionality with impulse response and DC gain tests.
+
 •	Demonstrate filtered outputs for simple test vectors (e.g., noisy sine input).
+
 •	Deliver reproducible RTL, testbenches, documentation, and OpenLane synthesis results.
 
+
 **DSP Tasks Offloaded from the CPU:**
+
 The FIR accelerator takes over repetitive math-heavy work that would otherwise slow down Microwatt. Instead of the CPU looping through hundreds of multiplications and additions, the accelerator filters directly in hardware. This is especially useful for:
+
 •	Noise reduction: Cleaning up raw sensor signals (like accelerometer, gyroscope, or ECG data) by smoothing out high-frequency noise. For example, a noisy sine wave comes out much cleaner after passing through the FIR.
+
 •	Moving average smoothing: Averaging the last few readings to reduce random spikes. This is common in IoT sensors, such as temperature or pressure monitors, where data can fluctuate a lot.
+
 •	Feature extraction for AI/ML: Preparing signals (like audio or vibration data) by isolating certain frequency bands. This gives Microwatt or higher-level ML models easier, cleaner data to work with.
+
 
 **Why it matters:**
 On its own, Microwatt would need to run thousands of operations to filter even a small batch of data. For example, filtering 256 samples with a 4-tap FIR requires nearly 1,800 multiplications and additions in software. With the FIR accelerator, that same job is handled in hardware, giving about a 4–5× speedup while leaving the CPU free to handle higher-level logic.
